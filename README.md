@@ -274,8 +274,8 @@ The `Funding_Analysis` sheet holds four pivot tables on the `India_Startup_Pulse
 ## 👩‍💻 Author
 
 **Soumya V George**
-Aspiring Data Analyst
-Kottayam, Kerala, India
+
+Aspiring Data Analyst | Kottayam, Kerala, India
 
 Combining 4+ years of experience in accounting and banking with data analytics skills in Excel, Power BI, SQL and Python.
 
